@@ -1,7 +1,6 @@
 import React from "react";
 import { Heart, Code, Palette, Zap, Shield, Users } from "lucide-react";
-import logoWhite from "../../assets/logo_white.png";
-import logoBlack from "../../assets/logo_black.png";
+import Logo from "./Logo";
 
 export default function About({ isDark }) {
   return (
@@ -14,27 +13,21 @@ export default function About({ isDark }) {
         {/* Main About Section */}
         <div className="bg-white dark:bg-dark-card rounded-xl shadow-lg p-8 border border-light-border dark:border-dark-border">
           <div className="flex items-center gap-4 mb-6">
-            <div className="w-16 h-16 flex items-center justify-center">
-              <img 
-                src={isDark ? logoWhite : logoBlack} 
-                alt="Attendance Pro Logo" 
-                className="w-full h-full object-contain"
-              />
-            </div>
+            <Logo size={64} />
             <div>
-              <h3 className="text-xl font-semibold text-light-text dark:text-dark-text">About Attendance Pro</h3>
+              <h3 className="text-xl font-semibold text-light-text dark:text-dark-text">About BioShift</h3>
               <p className="text-sm text-light-textSecondary dark:text-dark-textSecondary">Enterprise Attendance Management</p>
             </div>
           </div>
           <p className="text-light-textSecondary dark:text-dark-textSecondary mb-6 leading-relaxed">
-            This Attendance Dashboard was crafted with <Heart className="inline w-4 h-4 text-red-500" /> by the Elsewady HR Tech Team.
+            This Attendance Dashboard was crafted with <Heart className="inline w-4 h-4 text-red-500" /> by the BioShift Development Team.
             We believe in building beautiful, modern, and efficient tools for the workplace that make attendance management seamless and intuitive.
           </p>
           <p className="text-light-textSecondary dark:text-dark-textSecondary mb-6 leading-relaxed">
-            Our mission is to provide enterprise-grade attendance solutions that work seamlessly with ZKTeco devices, 
+            Our mission is to provide enterprise-grade attendance solutions that work seamlessly with ZKTeco devices,
             offering both face and fingerprint verification while maintaining a clean, professional interface.
           </p>
-          
+
           <div className="grid grid-cols-2 gap-4 mt-6">
             <div className="flex items-center gap-3">
               <Code className="w-5 h-5 text-light-accent dark:text-dark-accent" />
@@ -69,7 +62,7 @@ export default function About({ isDark }) {
                 <div className="text-xs text-light-accent dark:text-dark-accent">Full-Stack Development, System Design</div>
               </div>
             </div>
-            
+
             <div className="flex items-center gap-4 p-4 bg-gradient-to-r from-green-50 to-blue-50 dark:from-green-900/20 dark:to-blue-900/20 rounded-lg">
               <div className="w-16 h-16 rounded-full bg-gradient-to-r from-green-400 to-blue-500 flex items-center justify-center text-white font-bold text-2xl shadow-lg">
                 I
@@ -95,7 +88,7 @@ export default function About({ isDark }) {
             <h4 className="font-semibold text-light-text dark:text-dark-text mb-2">Employee Management</h4>
             <p className="text-sm text-light-textSecondary dark:text-dark-textSecondary">Comprehensive employee database with attendance tracking</p>
           </div>
-          
+
           <div className="text-center p-4">
             <div className="w-12 h-12 bg-gradient-to-r from-green-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-3">
               <Zap className="w-6 h-6 text-white" />
@@ -103,7 +96,7 @@ export default function About({ isDark }) {
             <h4 className="font-semibold text-light-text dark:text-dark-text mb-2">Real-time Sync</h4>
             <p className="text-sm text-light-textSecondary dark:text-dark-textSecondary">Automatic synchronization with ZKTeco devices</p>
           </div>
-          
+
           <div className="text-center p-4">
             <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-3">
               <Palette className="w-6 h-6 text-white" />
@@ -111,7 +104,7 @@ export default function About({ isDark }) {
             <h4 className="font-semibold text-light-text dark:text-dark-text mb-2">Modern Interface</h4>
             <p className="text-sm text-light-textSecondary dark:text-dark-textSecondary">Beautiful, responsive design with dark/light themes</p>
           </div>
-          
+
           <div className="text-center p-4">
             <div className="w-12 h-12 bg-gradient-to-r from-orange-500 to-red-600 rounded-full flex items-center justify-center mx-auto mb-3">
               <Shield className="w-6 h-6 text-white" />
@@ -119,7 +112,7 @@ export default function About({ isDark }) {
             <h4 className="font-semibold text-light-text dark:text-dark-text mb-2">Secure & Reliable</h4>
             <p className="text-sm text-light-textSecondary dark:text-dark-textSecondary">Enterprise-grade security and data protection</p>
           </div>
-          
+
           <div className="text-center p-4">
             <div className="w-12 h-12 bg-gradient-to-r from-teal-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-3">
               <Code className="w-6 h-6 text-white" />
@@ -127,7 +120,7 @@ export default function About({ isDark }) {
             <h4 className="font-semibold text-light-text dark:text-dark-text mb-2">Advanced Reports</h4>
             <p className="text-sm text-light-textSecondary dark:text-dark-textSecondary">Comprehensive reporting and analytics</p>
           </div>
-          
+
           <div className="text-center p-4">
             <div className="w-12 h-12 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-3">
               <Heart className="w-6 h-6 text-white" />
@@ -141,7 +134,7 @@ export default function About({ isDark }) {
       {/* Footer */}
       <div className="mt-8 text-center">
         <div className="text-xs text-light-textSecondary dark:text-dark-textSecondary">
-          &copy; {new Date().getFullYear()} Elsewady HR Tech. All rights reserved.
+          &copy; {new Date().getFullYear()} BioShift. All rights reserved.
         </div>
         <div className="text-xs text-light-textSecondary dark:text-dark-textSecondary mt-1">
           Version 1.0.0 | Built with React, Electron, and Tailwind CSS
